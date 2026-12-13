@@ -12,11 +12,11 @@ Get the files from the [latest release](../../releases/latest):
 
 | System | File |
 |---|---|
-| Windows 10 and 11 (64-bit) | `llemonAI-Bare-Acts-1.0.3.exe` (runs as is, no installer) |
-| Android 8 and later | `llemonAI-Bare-Acts-1.0.3-android.apk` |
-| macOS 12 and later (Apple Silicon and Intel) | `llemonAI-Bare-Acts-1.0.3-macos.dmg` (or the `.zip`) |
+| Windows 10 and 11 (64-bit) | `llemonAI-Bare-Acts-1.0.5.exe` (runs as is, no installer) |
+| Android 8 and later | `llemonAI-Bare-Acts-1.0.5-android.apk` |
+| macOS 12 and later (Apple Silicon and Intel) | `llemonAI-Bare-Acts-1.0.5-macos.dmg` (or the `.zip`) |
 
-`SHA256SUMS-1.0.3.txt` lists each file's SHA-256 checksum.
+`SHA256SUMS-1.0.5.txt` lists each file's SHA-256 checksum.
 
 **macOS, first launch:** the app is not notarised, so macOS stops it the first time. Open **System Settings > Privacy & Security**, scroll down and click **Open Anyway** next to llemonAI Bare Acts.
 
